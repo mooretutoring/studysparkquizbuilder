@@ -1,0 +1,11 @@
+{
+  "name": "studysparkquizbuilder",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.x" },
+  "scripts": {
+    "build": "node --check render-app/server.mjs",
+    "start": "node render-app/server.mjs"
+  },
+  "dependencies": { "@anthropic-ai/sdk": "1.25.0" }
+}

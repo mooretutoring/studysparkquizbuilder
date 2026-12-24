@@ -4,8 +4,8 @@ services:
     name: studysparkquizbuilder
     runtime: node
     plan: free
-    buildCommand: npm ci --prefix render-app
-    startCommand: node render-app/server.mjs
+    buildCommand: npm ci
+    startCommand: npm start
     healthCheckPath: /healthz
     envVars:
       - key: NODE_VERSION

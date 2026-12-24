@@ -19,8 +19,11 @@ In Render choose **New > Blueprint**, pick this repository, and fill in:
 | `DAILY_LIMIT` | AI quizzes per day for the whole site (default 50, resets at midnight UTC). |
 | `CLAUDE_MODEL` | Optional. Defaults to `claude-opus-5-6`. |
 
+If you use **New > Web Service** instead, set Language to **Node**, Build Command to `npm ci`,
+Start Command to `npm start`, and add the settings above under Environment.
+
 The daily count is kept in memory and resets when the server restarts, so also set a
 monthly spend limit in the Claude Console.
 
-Run it locally with `npm ci --prefix render-app`, set the variables above, then
-`node render-app/server.mjs` and open http://localhost:10000.
+Run it locally with `npm ci`, set the variables above, then
+`npm start` and open http://localhost:10000.
