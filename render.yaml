@@ -1,0 +1,18 @@
+# Render Blueprint for Study Spark Quiz Builder.
+services:
+  - type: web
+    name: studysparkquizbuilder
+    runtime: node
+    plan: free
+    buildCommand: npm ci --prefix render-app
+    startCommand: node render-app/server.mjs
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: CLASS_PASSCODE
+        sync: false
+      - key: DAILY_LIMIT
+        value: "50"
